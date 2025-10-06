@@ -1,4 +1,4 @@
-# 🎨 Canvas Editor
+# 🎨 canvas_eDIT
 
 A powerful, web-based canvas editor built with React and Fabric.js. Create, edit, and collaborate on 2D designs with real-time saving powered by Firebase Firestore.
 
@@ -82,16 +82,9 @@ service cloud.firestore {
 }
 ```
 
-## 🛠 Available Scripts
-
-- `npm start` - Start the development server
-- `npm test` - Run tests
-- `npm run build` - Create a production build
-- `npm run eject` - Eject from create-react-app (use with caution)
-
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License
 
 ## 🙏 Acknowledgments
 
